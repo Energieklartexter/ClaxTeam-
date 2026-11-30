@@ -31,8 +31,11 @@ ist noch nicht erprobt. Rückmeldungen,
 auch kritische, sind willkommen. Am hilfreichsten ist die Antwort der KI
 selbst, nicht nur der Eindruck dazu.
 
-Fassung 5.3 (27.11.2026) ist Kandidat, nicht aktiv: geprüft in Runde 1,
-noch nicht erprobt und nicht freigegeben.
+Fassung 5.3 (27.11.2026) ist die aktive Fassung und liegt in
+`skills/clax-framework/SKILL.md`. Sie baut auf 5.1 auf und ist in drei
+Prüfrunden nachgebessert worden. Erprobt ist sie noch nicht: kein Lauf,
+kein Modell. Die Entwürfe 5.2 und 6.0 sind nicht übernommen, sie stehen
+nur in der Git-Historie.
 
 ## Wer hier Regeln ändert
 
